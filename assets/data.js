@@ -42,6 +42,24 @@ window.ARCHIVE = {
    "items": [
     {
      "type": "set",
+     "name": "Andijola Juli",
+     "media": [
+      {
+       "type": "video",
+       "src": "media/shoots/Andijola%20Juli/outnow1neu.mp4",
+       "name": "outnow1neu",
+       "poster": "media/shoots/Andijola%20Juli/outnow1neu.jpg"
+      },
+      {
+       "type": "video",
+       "src": "media/shoots/Andijola%20Juli/outnow2neu.mp4",
+       "name": "outnow2neu",
+       "poster": "media/shoots/Andijola%20Juli/outnow2neu.jpg"
+      }
+     ]
+    },
+    {
+     "type": "set",
      "name": "Eylie",
      "media": [
       {
