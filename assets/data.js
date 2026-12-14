@@ -25,12 +25,17 @@ window.ARCHIVE = {
     },
     {
      "type": "video",
-     "src": "media/music-videos/03_Eylie%20-%20til%20insta%20post.mp4",
+     "src": "media/music-videos/03_LostEm%20-%20im%20hurting.mp4",
+     "name": "LostEm"
+    },
+    {
+     "type": "video",
+     "src": "media/music-videos/04_Eylie%20-%20til%20insta%20post.mp4",
      "name": "Eylie"
     },
     {
      "type": "video",
-     "src": "media/music-videos/04_DARRALLO%20X%20DESIRES%20-%20GET%20UP%20OUT%20UR%20BODY.mp4",
+     "src": "media/music-videos/05_DARRALLO%20X%20DESIRES%20-%20GET%20UP%20OUT%20UR%20BODY.mp4",
      "name": "DARRALLO X DESIRES"
     }
    ],
